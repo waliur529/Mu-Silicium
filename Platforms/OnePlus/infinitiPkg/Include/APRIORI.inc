@@ -25,13 +25,13 @@ APRIORI DXE {
   INF Binaries/infiniti/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/NpaDxe/NpaDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
+  INF Binaries/infiniti/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
+  INF Binaries/infiniti/QcomPkg/Drivers/TzDxe/ScmDxeCompat.inf
   INF Binaries/infiniti/QcomPkg/Drivers/MailboxDxe/MailboxDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/QcomScmiDxe/QcomScmiDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/VcsDxe/VcsDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/ClockDxe/ClockDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/ICBDxe/ICBDxe.inf
-  INF Binaries/infiniti/QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf
-  INF Binaries/infiniti/QcomPkg/Drivers/TzDxe/ScmDxeCompat.inf
   INF Binaries/infiniti/QcomPkg/Drivers/TLMMDxe/TLMMDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/QupDxe/QupDxe.inf
   INF Binaries/infiniti/QcomPkg/Drivers/I2CDxe/I2CDxe.inf
